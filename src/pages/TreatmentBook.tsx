@@ -40,13 +40,15 @@ export const TreatmentBook: React.FC = () => {
         <div>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '2.5rem' }}>
                 <div>
-                    <button
-                        onClick={() => navigate('/patients')}
-                        className="btn btn-secondary"
-                        style={{ padding: '0.5rem 1rem', marginBottom: '1rem', fontSize: '0.85rem' }}
-                    >
-                        <ArrowLeft size={16} /> Ortga qaytish
-                    </button>
+                    <div className="no-print">
+                        <button
+                            onClick={() => navigate('/patients')}
+                            className="btn btn-secondary"
+                            style={{ padding: '0.5rem 1rem', marginBottom: '1rem', fontSize: '0.85rem' }}
+                        >
+                            <ArrowLeft size={16} /> Ortga qaytish
+                        </button>
+                    </div>
                     <h1>Muolaja daftarchasi</h1>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '1.5rem', marginTop: '0.5rem' }}>
                         <div style={infoBadgeStyle}>
@@ -67,7 +69,7 @@ export const TreatmentBook: React.FC = () => {
                         </div>
                     </div>
                 </div>
-                <div style={{ display: 'flex', gap: '1rem' }}>
+                <div style={{ display: 'flex', gap: '1rem' }} className="no-print">
                     <button className="btn btn-secondary" onClick={() => window.print()}>
                         <Printer size={18} /> Chop etish
                     </button>

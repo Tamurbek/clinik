@@ -352,3 +352,68 @@ input[type="date"]::-webkit-calendar-picker-indicator {
     transform: translateY(0);
   }
 }
+
+/* Print Styles */
+@media print {
+
+  .sidebar,
+  .btn,
+  .btn-secondary,
+  .btn-primary,
+  button,
+  .no-print {
+    display: none !important;
+  }
+
+  .layout {
+    display: block !important;
+  }
+
+  .main-content {
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+  }
+
+  .card {
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+  }
+
+  .treatment-grid-container {
+    overflow: visible !important;
+    border: none !important;
+  }
+
+  .treatment-grid {
+    min-width: 100% !important;
+    border: 1px solid #000 !important;
+  }
+
+  .grid-header,
+  .grid-row {
+    grid-template-columns: 30px 1fr 40px repeat(15, 30px) !important;
+  }
+
+  .grid-cell {
+    border-color: #000 !important;
+    color: #000 !important;
+    padding: 0.25rem !important;
+    font-size: 10px !important;
+  }
+
+  h1 {
+    -webkit-text-fill-color: #000 !important;
+    color: #000 !important;
+    font-size: 18pt !important;
+    margin-bottom: 10pt !important;
+  }
+
+  input.input {
+    border: none !important;
+    background: transparent !important;
+    padding: 0 !important;
+    font-weight: bold !important;
+  }
+}
